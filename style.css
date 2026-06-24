@@ -1,0 +1,49 @@
+.Parent,
+.child {
+  border: solid;
+}
+
+.Parent {
+  margin-bottom: 30px;
+  padding: 5px;
+  height: 95vh;
+  display: grid;
+  grid-template-columns: 1fr 4fr 1fr;
+  grid-template-rows: 1fr 4fr 1fr;
+  gap: 5px;
+}
+.child {
+  padding: 10px;
+  background-color: yellowgreen;
+  font-weight: bolder;
+  font-size: larger;
+}
+
+.nav {
+  grid-row: 1/5;
+}
+
+.header {
+  grid-column: 2/4;
+}
+
+.article {
+  grid-row: 2/3;
+}
+.add {
+  grid-row: 2/3;
+}
+
+.footer {
+  grid-column: 2/4;
+}
+
+a {
+  text-decoration: none;
+  font-weight: bold;
+  font-size: larger;
+  border: 2px solid black;
+  border-radius: 25px;
+  color: burlywood;
+  background-color: rgb(15, 14, 14);
+}
